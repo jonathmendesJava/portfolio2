@@ -1,0 +1,29 @@
+---
+description: Padrões React alinhados ao react-doctor neste portfolio
+globs: src/**/*.{ts,tsx}
+alwaysApply: false
+---
+
+# React Doctor — convenções do projeto
+
+Antes de finalizar mudanças em `src/`, execute `npm run doctor`.
+
+## Arquitetura
+
+- Seções em `src/sections/` — uma responsabilidade por arquivo
+- UI reutilizável em `src/components/ui/` e layout em `components/layout/`
+- Conteúdo estático em `src/data/portfolio.content.ts`, não hardcoded em JSX
+- Hooks em `src/hooks/`; animações anime.js em `src/lib/anime/`
+
+## React
+
+- Preferir composição a props drilling profundo
+- `key` estáveis em listas (ids do domínio)
+- Respeitar `usePrefersReducedMotion` ao adicionar motion
+- Evitar `useEffect` para lógica derivável do state
+
+## Acessibilidade
+
+- Landmarks: `header`, `main`, `footer`, `section` com `id` para âncoras
+- Links externos: `rel="noopener noreferrer"`
+- Botões para ações; links para navegação
