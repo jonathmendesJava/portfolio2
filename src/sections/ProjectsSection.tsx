@@ -90,8 +90,17 @@ export function ProjectsSection() {
                   asChild
                   size="sm"
                   variant="outline"
-                  borderColor="border.subtle"
+                  borderColor="accent.cyan"
+                  color="accent.cyan"
+                  fontWeight="600"
                   borderRadius="full"
+                  borderWidth="1.5px"
+                  bg="accent.cyan/10"
+                  _hover={{
+                    bg: 'accent.cyan',
+                    color: 'surface',
+                    borderColor: 'accent.cyan',
+                  }}
                 >
                   <Link href={project.href} target="_blank" rel="noopener noreferrer">
                     Ver demo
